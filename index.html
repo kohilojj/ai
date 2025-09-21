@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opettava Chatbot - Ultra</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Opettava Chatbot — Ultra</h1><div id="status">Server: unknown</div></header>
+<main>
+<section id="chat">
+  <div id="messages"></div>
+  <div id="composer">
+    <input id="msg" placeholder="Kirjoita..." />
+    <button id="send">Lähetä</button>
+    <button id="teachBtn">Opeta</button>
+  </div>
+</section>
+<aside id="side">
+  <h3>Tiedot</h3>
+  <div>Knowledge count: <span id="count">0</span></div>
+  <button id="exportBtn">Vie JSON</button>
+  <input id="importFile" type="file" />
+</aside>
+</main>
+
+<div id="teachModal" class="modal hidden">
+  <div class="modal-content">
+    <h2>Opeta bottia</h2>
+    <label>Prompt</label><input id="teachPrompt" />
+    <label>Vastaus</label><textarea id="teachResponse"></textarea>
+    <label>Tagit (pilkuilla)</label><input id="teachTags" />
+    <div class="actions"><button id="teachSave">Tallenna</button><button id="teachClose">Sulje</button></div>
+  </div>
+</div>
+
+<script src="chat.js"></script>
+</body>
+</html>

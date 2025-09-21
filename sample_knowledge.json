@@ -1,0 +1,26 @@
+[
+  {
+    "prompt": "Mikä on kierrätys?",
+    "response": "Kierrätys on materiaalien uudelleenkäyttöä luonnonvarojen säästämiseksi.",
+    "tags": [
+      "kierrätys",
+      "ympäristö"
+    ]
+  },
+  {
+    "prompt": "Kuinka teen prestige?",
+    "response": "Kokoa vaadittu summa ja paina Prestige-painiketta. Saat timantteja ja peli resettaa edistymisen.",
+    "tags": [
+      "prestige",
+      "ohje"
+    ]
+  },
+  {
+    "prompt": "Miten myyn roskasäiliöt?",
+    "response": "Avaa kauppa ja valitse 'Myy' -toiminto myydäksesi roskasäiliöt.",
+    "tags": [
+      "kauppa",
+      "ohje"
+    ]
+  }
+]
